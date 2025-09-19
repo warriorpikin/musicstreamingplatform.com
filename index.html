@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Music Streaming Platform</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="gradient-bg"></div>
+	<div class="container">
+		<header>
+			<h1>Music Streaming Platform</h1>
+			<input type="text" id="searchBar" placeholder="Search for music, artist...">
+		</header>
+		<main>
+			<div id="musicList" class="music-list"></div>
+		</main>
+	</div>
+	<div id="musicOverlay" class="music-overlay hidden">
+		<div class="overlay-card">
+			<button id="closeOverlay" class="arrow-btn">&#8595;</button>
+			<img id="overlayImg" src="" alt="Music Cover" class="overlay-img">
+			<div class="overlay-info">
+				<h2 id="overlayTitle"></h2>
+				<p id="overlayArtist"></p>
+			</div>
+			<audio id="overlayAudio" controls></audio>
+		</div>
+	</div>
+	<button id="overlayIcon" class="overlay-icon hidden">&#127925;</button>
+	<script src="script.js"></script>
+</body>
+</html>
